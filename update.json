@@ -1,7 +1,1 @@
-{
-  "versionCode": 49,
-  "versionName": "7.10.2",
-  "apkUrl": "https://raw.githubusercontent.com/zapks-cloud/fbplaylist-update/main/5-fbplaylist-7.10.2.apk",
-  "sha256": "1f2e5e4604f9423182f33af287a63e5f39739d642a4b5f8e759813d872a381ad",
-  "notes": "تشغيل روابط يوتيوب، صفحة تحديث التطبيق من داخله، وإصلاحات."
-}
+{"versionCode":50,"versionName":"7.10.3","apkUrl":"https://raw.githubusercontent.com/zapks-cloud/fbplaylist-update/main/1-6-fbplaylist-7.10.3.apk","sha256":"a2f7179fdc5d371c97721419010ca01e1df2cbe7fa035ef5b01c69b704ee2e0f","notes":"إصلاح تشغيل يوتيوب داخل التطبيق (خطأ 150)."}
