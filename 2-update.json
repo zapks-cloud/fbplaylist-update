@@ -1,0 +1,7 @@
+{
+  "versionCode": 50,
+  "versionName": "7.10.3",
+  "apkUrl": "https://raw.githubusercontent.com/zapks-cloud/fbplaylist-update/main/6-fbplaylist-7.10.3.apk",
+  "sha256": "a2f7179fdc5d371c97721419010ca01e1df2cbe7fa035ef5b01c69b704ee2e0f",
+  "notes": "إصلاح تشغيل يوتيوب داخل التطبيق (خطأ 150)."
+}
