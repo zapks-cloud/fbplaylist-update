@@ -1,1 +1,7 @@
-{"versionCode":56,"versionName":"7.10.9","apkUrl":"https://raw.githubusercontent.com/zapks-cloud/fbplaylist-update/main/1-fbplaylist-7.10.9.apk","sha256":"04c57e0cd2214d875829c5886844aaa7242e605128705a37cd00ba7150ded2f7","notes":"زر فتح في يوتيوب بنقرة واحدة عند حظر يوتيوب."}
+{
+  "versionCode": 58,
+  "versionName": "7.10.11",
+  "apkUrl": "https://github.com/zapks-cloud/fb-playlist/releases/download/v7.10.11/fbplaylist-7.10.11.apk",
+  "sha256": "190fa3a89f74b2360316b25b7d26d229b7a2ee7d93bc64dd870ee1d27af6da82",
+  "notes": "Fixes the YouTube account button in Settings (the sign-in page did not open) and shows each sign-in step."
+}
